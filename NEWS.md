@@ -1,3 +1,8 @@
+# charlatan (development version)
+
+### BUG FIXES
+* `CreditCardProvider` and `ch_credit_card_number()` now make numbers with the correct length for each card type and a valid Luhn check digit. Before, most numbers were too long or failed the check, because the prefix length was counted wrongly.
+
 # charlatan 0.6.2
 
 No changes but a rebuild of the docs with a new version of devtools. Due to
