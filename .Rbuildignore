@@ -19,3 +19,5 @@ appveyor.yml
 .git
 ^\.github$
 ^CRAN-SUBMISSION$
+^AGENTS\.md$
+^CLAUDE\.md$
