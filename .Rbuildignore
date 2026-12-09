@@ -21,3 +21,4 @@ appveyor.yml
 ^CRAN-SUBMISSION$
 ^AGENTS\.md$
 ^CLAUDE\.md$
+^codecov\.yml$
