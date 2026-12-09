@@ -1,3 +1,9 @@
+# charlatan (development version)
+
+### BUG FIXES
+* `PersonProvider_ja_JP` and `ch_name(locale = "ja_JP")` now return names; before, `render()` and `kana_name()` always returned a blank string. `render()` uses the romanized names, like `first_name()` and `last_name()`. `first_kana_name_female()` no longer returns an empty string.
+* `ja_JP` is now an allowed locale for `PersonProvider`, so `fraudster("ja_JP")$name()` works.
+
 # charlatan 0.6.2
 
 No changes but a rebuild of the docs with a new version of devtools. Due to
